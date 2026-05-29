@@ -1,0 +1,60 @@
+{
+  "logistic_regression": {
+    "default": {
+      "solver": "lbfgs",
+      "penalty": "l2",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 1000,
+      "multi_class": "ovr"
+    },
+    "strong_regularization": {
+      "solver": "lbfgs",
+      "penalty": "l2",
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 1000,
+      "multi_class": "ovr"
+    },
+    "weak_regularization": {
+      "solver": "lbfgs",
+      "penalty": "l2",
+      "C": 10.0,
+      "class_weight": "balanced",
+      "max_iter": 1000,
+      "multi_class": "ovr"
+    },
+    "liblinear": {
+      "solver": "liblinear",
+      "penalty": "l2",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 1000,
+      "multi_class": "ovr"
+    },
+    "saga_l1": {
+      "solver": "saga",
+      "penalty": "l1",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 1000,
+      "multi_class": "ovr"
+    },
+    "no_class_weight": {
+      "solver": "lbfgs",
+      "penalty": "l2",
+      "C": 1.0,
+      "class_weight": null,
+      "max_iter": 1000,
+      "multi_class": "ovr"
+    },
+    "multinomial": {
+      "solver": "lbfgs",
+      "penalty": "l2",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 1000,
+      "multi_class": "multinomial"
+    }
+  }
+}

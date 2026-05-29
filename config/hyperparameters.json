@@ -1,0 +1,60 @@
+{
+  "default": {
+    "text": {
+      "tfidf": true,
+      "char_ngram": true,
+      "word_ngram": false,
+      "tfidf_max_features": 5000,
+      "char_ngram_range": [3, 6],
+      "char_ngram_max_features": 5000
+    },
+    "metadata": {
+      "onehot": true,
+      "target": false
+    }
+  },
+
+  "experiments": [
+    {
+      "name": "tfidf_only",
+      "description": "TF-IDF features only",
+      "config": {
+        "text": {"tfidf": true, "char_ngram": false, "word_ngram": false},
+        "metadata": {"onehot": false}
+      }
+    },
+    {
+      "name": "tfidf_metadata",
+      "description": "TF-IDF + metadata one-hot encoding",
+      "config": {
+        "text": {"tfidf": true, "char_ngram": false, "word_ngram": false},
+        "metadata": {"onehot": true}
+      }
+    },
+    {
+      "name": "char_ngram_only",
+      "description": "Character n-grams only",
+      "config": {
+        "text": {"tfidf": false, "char_ngram": true, "word_ngram": false},
+        "metadata": {"onehot": false}
+      }
+    },
+    {
+      "name": "all_features",
+      "description": "All text and metadata features",
+      "config": {
+        "text": {"tfidf": true, "char_ngram": true, "word_ngram": false},
+        "metadata": {"onehot": true}
+      }
+    },
+    {
+      "name": "word_ngram_metadata",
+      "description": "Word n-grams + metadata",
+      "config": {
+        "text": {"tfidf": false, "char_ngram": false, "word_ngram": true},
+        "metadata": {"onehot": true},
+        "word_ngram_range": [1, 2]
+      }
+    }
+  ]
+}

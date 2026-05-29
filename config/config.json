@@ -1,0 +1,11 @@
+{
+    "run_name":"20260526_step1_logistic_regression",
+    "output_dir":"C:/QDP_projects/Test_May_2026/T0001/outputs",
+    "config_path": "C:/QDP_projects/Test_May_2026/T0001/configs\configs.json",
+    "data_paths": {
+        "metadata_fields_used_path":"C:/Users/info/OneDrive/Documents/GENNOVATE/P_2026_02/analyse_CSV_Els_2/QDP_IO/input/metadata_fields_used.json",
+        "broad_concepts_indicators_path":"C:/Users/info/OneDrive/Documents/GENNOVATE/P_2026_02/analyse_CSV_Els_2/QDP_IO/input/broad_concepts_indicators.json",
+        "classifiers_path":"C:/Users/info/OneDrive/Documents/GENNOVATE/P_2026_02/analyse_CSV_Els_2/QDP_IO/input/classifiers.json",
+        "final_training_data_path":"C:/Users/info/OneDrive/Documents/GENNOVATE/P_2026_02/analyse_CSV_Els_2/intermediate_results3/final_training_data.json",
+    }
+}
